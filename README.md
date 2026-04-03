@@ -28,7 +28,7 @@ terraform apply -var="domain_name=yourclient.com"
 Add these to your GitHub Repository Secrets:
 - `AWS_ACCESS_KEY_ID`
 - `AWS_SECRET_ACCESS_KEY`
-- `S3_BUCKET`
+- `S3_BUCKET` (e.g., yourclient.com)
 - `CLOUDFRONT_DIST_ID`
 
 ## 📡 IoT & Real-Time (Upcoming)
